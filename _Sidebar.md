@@ -1,0 +1,1 @@
+[taj](https://www.wordproject.org/bibles/ti/01/1.htm)
