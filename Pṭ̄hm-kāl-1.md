@@ -12,7 +12,9 @@ nı reìm ræk nận phracêā thrng nermit s̄r̂āng f̂ā [[læa]] p̄hæ̀nd
 
 6 phracêā trạs̄ ẁā"cng h̄ı̂ mī phụ̄̂n xākāṣ̄ nı rah̄ẁāng n̂ả læa cng h̄ı̂ phụ̄̂n xākāṣ̄ nận yæk n̂ả xxk cāk n̂ả"
 
-7 phracêā thrng s̄r̂āng phụ̄̂n xākāṣ̄ læa thrng yæk n̂ả sụ̀ng xyū̀ tı̂ phụ̄̂n xākāṣ̄ cāk n̂ả sụ̀ng xyū̀ h̄enụ̄x phụ̄̂n xākāṣ̄ k̆ pĕn dạngnận 8 phracêā thrng reīyk phụ̄̂n xākāṣ̄ ẁā f̂ā mī welā yĕn læa welā chêā pĕn wạn thī̀ s̄xng
+7 phracêā thrng s̄r̂āng phụ̄̂n xākāṣ̄ læa thrng yæk n̂ả sụ̀ng xyū̀ tı̂ phụ̄̂n xākāṣ̄ cāk n̂ả sụ̀ng xyū̀ h̄enụ̄x phụ̄̂n xākāṣ̄ k̆ pĕn dạngnận 
+
+8 phracêā thrng reīyk phụ̄̂n xākāṣ̄ ẁā f̂ā mī welā yĕn læa welā chêā pĕn wạn thī̀ s̄xng
 
 9 phracêā trạs̄ ẁā"cng h̄ı̂ n̂ả thī̀ xyū̀ tı̂ f̂ā rwbrwm k̄hêā xyū̀ h̄æ̀ng deīywkạn læa cng h̄ı̂ thī̀ h̄æ̂ng prākt̩ k̄hụ̂n" k̆ pĕn dạngnận
 
